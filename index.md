@@ -1,8 +1,8 @@
 # Privacy Policy for Mitra Sarathi
 
 **Effective Date:** July 4, 2026  
-**Last Updated:** July 4, 2026  
-**Version:** 3.0  
+**Last Updated:** December 25, 2026  
+**Version:** 3.2  
 **Developer:** Mitra Sarathi Team  
 
 ---
@@ -26,6 +26,7 @@ By installing or using Mitra Sarathi, you agree to the practices described in th
 ### 2.2 Information Collected Automatically
 
 - **Usage Metrics:** We collect aggregate, non-identifiable processing statistics such as total images processed, document types handled, and feature utilization frequency. These metrics help us improve our proprietary optimization algorithms and deliver personalized usage insights within the Extension.
+- **Anonymous Diagnostic Telemetry:** To detect crashes and fix bugs proactively, the Extension sends strictly anonymous, aggregated diagnostic error codes (e.g., error type, extension version, bundle line reference, and size range buckets). This telemetry contains **no** user IDs, email addresses, IP addresses, visited URLs, filenames, form values, or file contents, and is stored solely as daily aggregate counters. You can disable this telemetry at any time via Extension local storage (`mitra_diag_enabled = false`).
 - **Subscription Status:** Your active plan tier (Free, PRO, or ULTRA) and associated quota consumption data are stored to enforce fair-use limits and deliver appropriate service levels.
 - **Extension Configuration:** Your preferences, including auto-resize settings, blocked website lists, and notification preferences, are stored locally using Chrome's Storage API.
 
@@ -195,8 +196,8 @@ This Privacy Policy shall be governed by and construed in accordance with the la
 For questions, concerns, data deletion requests, or to exercise your privacy rights, please contact:
 
 **Developer:** Mitra Sarathi Team  
-**Email:** dev.abhishek.ai@gmail.com  
-**Extension:** Mitra Sarathi (AI-Powered Form Assistant)
+**Email:** abhikhrwl@gmail.com  
+**Extension:** Mitra Sarathi (AI-Powered Form Assistant)  
 
 ---
 
